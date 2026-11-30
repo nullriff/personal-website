@@ -1,0 +1,18 @@
+:root {
+  --color-bg: #fafafa;
+  --color-text: #2f2f2f;
+  --color-heading: #1a1a1a;
+  --color-muted: #7c7c7c;
+  --color-accent: #2456d6;
+  --color-accent-strong: #0f2f8f;
+  --color-border: #e2e2e2;
+  --color-code-bg: #f1f1f1;
+  --font-body: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-size-base: 1.3125rem;
+  --font-size-sm: 0.9rem;
+  --content-width: 46rem;
+  --space-gutter: 2rem;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+}

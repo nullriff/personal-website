@@ -1,0 +1,29 @@
+---
+import { SITE } from "../config";
+
+const links = [
+  { label: "Home", href: "/" },
+  { label: "Blog", href: "/blog/" },
+];
+
+const path = Astro.url.pathname;
+
+const isActive = (href: string) =>
+  href === "/" ? path === "/" : path.startsWith(href);
+---
+
+<header class="top-header">
+  <a class="site-name" href="/">
+    {SITE.title}
+  </a>
+  <nav class="site-nav">
+    {links.map((link) => (
+      <a
+        href={link.href}
+        aria-current={isActive(link.href) ? "page" : undefined}
+      >
+        {link.label}
+      </a>
+    ))}
+  </nav>
+</header>

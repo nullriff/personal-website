@@ -1,0 +1,20 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { formatDate } from "../utils/date";
+
+interface Props {
+  post: CollectionEntry<"blog">;
+}
+
+const { post } = Astro.props;
+---
+
+<li class="post-list-item">
+  <span class="post-list-date">{formatDate(post.data.pubDate)}</span>
+  <a class="post-list-title" href={`/blog/${post.id}/`}>
+    {post.data.title}
+  </a>
+  {post.data.description && (
+    <span class="post-list-desc">{post.data.description}</span>
+  )}
+</li>
